@@ -1,5 +1,13 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/fonts/manrope-latin-variable.woff2") format("woff2");
+}
+
 :root {
   color-scheme: dark;
   --brand-blue: #1e5096;
@@ -20,7 +28,7 @@ body {
   margin: 0;
   background: #02030a;
   color: #f8fafc;
-  font-family: var(--font-manrope), "Manrope", Arial, sans-serif !important;
+  font-family: "Manrope", Arial, sans-serif !important;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
