@@ -70,7 +70,7 @@ export default function ThanksPage() {
                 Last 70 seats remaining...
               </p>
               <a
-                href="https://us06web.zoom.us/webinar/register/1817895398312/WN_phhWVNeFSJWAWJbzb8zs0w"
+                href="https://us06web.zoom.us/webinar/register/7517961959120/WN_dWX-dsLFR_WdeE1M80PJ4w"
                 className="primary-cta mt-5 w-full rounded-xl bg-[linear-gradient(100deg,#1e5096_0%,#0ea5e9_48%,#6d5dfc_100%)] px-6 py-3.5 text-center text-sm font-extrabold text-white shadow-[0_22px_52px_rgba(14,165,233,0.34),0_0_32px_rgba(109,93,252,0.28)] transition focus:outline-none focus:ring-2 focus:ring-cyan-300/40 focus:ring-offset-2 focus:ring-offset-[#05070d] sm:w-auto"
               >
                 <span>Register for the Masterclass</span>
