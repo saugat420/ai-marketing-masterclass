@@ -5,7 +5,7 @@ export default function FacebookPage() {
   return (
     <SimpleActionPage
       {...sharedActionContent}
-      buttonHref="https://us06web.zoom.us/webinar/register/6917960349678/WN_dWX-dsLFR_WdeE1M80PJ4w"
+      buttonHref="https://us06web.zoom.us/webinar/register/9017965582925/WN_l80GWe1PREycdYbowsQMwQ"
     />
   );
 }

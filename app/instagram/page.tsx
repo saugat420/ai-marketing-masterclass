@@ -5,7 +5,7 @@ export default function InstagramPage() {
   return (
     <SimpleActionPage
       {...sharedActionContent}
-      buttonHref="https://us06web.zoom.us/webinar/register/3517960349554/WN_dWX-dsLFR_WdeE1M80PJ4w"
+      buttonHref="https://us06web.zoom.us/webinar/register/2817965582805/WN_l80GWe1PREycdYbowsQMwQ"
     />
   );
 }
