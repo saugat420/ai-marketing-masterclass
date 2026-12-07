@@ -19,7 +19,7 @@ export function HeroSection() {
           </h1>
           <p className="mx-auto mt-7 max-w-[21rem] break-words text-base leading-7 text-slate-300 sm:mt-8 sm:max-w-3xl sm:text-lg sm:leading-7">
             In this free masterclass, you&apos;ll learn how AI Marketing can help you build a high
-            paying freelancer career in 2026 even if you are a beginner.
+            paying freelancer career in 2027 even if you are a beginner.
           </p>
 
           <div className="mt-9 flex flex-col items-center gap-4 sm:mt-10">
@@ -30,7 +30,7 @@ export function HeroSection() {
               <span>Reserve My Free Seat</span>
             </a>
             <p className="rounded-full border border-white/10 bg-black/30 px-4 py-1.5 text-sm font-extrabold text-white shadow-lg shadow-black/20 backdrop-blur">
-              Hurry! Only 100 Seats Available.
+              Last 39 seats remaining
             </p>
           </div>
         </div>

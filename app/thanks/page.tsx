@@ -67,7 +67,7 @@ export default function ThanksPage() {
                 Reserve your seat now to receive the Zoom access details.
               </p>
               <p className="mt-2 text-sm leading-6 text-slate-300">
-                Last 70 seats remaining...
+                Last 39 seats remaining
               </p>
               <a
                 href="https://us06web.zoom.us/webinar/register/2917965607514/WN_l80GWe1PREycdYbowsQMwQ"

@@ -7,7 +7,7 @@ export function Footer() {
           alt="Sikumna"
           className="h-9 w-auto object-contain"
         />
-        <p>Copyright (c) 2026 Sikumna Nepal. All rights reserved.</p>
+        <p>Copyright (c) 2027 Sikumna Nepal. All rights reserved.</p>
       </div>
     </footer>
   );
