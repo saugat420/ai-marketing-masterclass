@@ -28,7 +28,7 @@ export default function RootLayout({
       <head>
         <Script
           async
-          src="https://www.googletagmanager.com/gtm.js?id=AW-325392787"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-PCRS9SZ2"
           strategy="beforeInteractive"
         />
         <Script id="google-tag" strategy="beforeInteractive">
