@@ -14,7 +14,7 @@ export default function ThanksPage() {
               <span className="live-pulse-dot" />
               LIVE
             </span>
-            <span>9th December at 8 PM on ZOOM</span>
+            <span>13th December at 8 PM on ZOOM</span>
           </div>
           <h1 className="mx-auto max-w-[22rem] text-[2rem] font-extrabold leading-tight sm:max-w-4xl sm:text-5xl">
             <span className="block sm:inline">You&apos;re Registered</span>{" "}
@@ -49,7 +49,7 @@ export default function ThanksPage() {
                 Live Session
               </div>
               <div className="px-4 py-4">
-                <p className="text-4xl font-black leading-none text-white">9</p>
+                <p className="text-4xl font-black leading-none text-white">13</p>
                 <p className="mt-1 text-sm font-extrabold uppercase tracking-[0.2em] text-cyan-200">
                   Dec
                 </p>
@@ -91,7 +91,7 @@ export default function ThanksPage() {
           </p>
           <div className="mt-8 flex justify-center">
             <a
-              href="https://chat.whatsapp.com/BbXc6A99h4U8HvSXS8glUE"
+              href="https://chat.whatsapp.com/G0CiWoMWsJyFV48AUa511K"
               className="primary-cta whatsapp-cta rounded-full px-6 py-3.5 text-sm font-extrabold text-white transition focus:outline-none focus:ring-2 focus:ring-green-300/50 focus:ring-offset-2 focus:ring-offset-[#05070d]"
             >
               <span className="inline-flex items-center gap-2">

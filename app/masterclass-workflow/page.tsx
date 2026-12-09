@@ -5,7 +5,7 @@ export default function MasterclassWorkflowPage() {
   return (
     <SimpleActionPage
       {...sharedActionContent}
-      buttonHref="https://us06web.zoom.us/webinar/register/1417965583251/WN_l80GWe1PREycdYbowsQMwQ"
+      buttonHref="https://us06web.zoom.us/webinar/register/6017968204531/WN_yuDoTWTxQjSSWMo_LMZqZQ"
     />
   );
 }
