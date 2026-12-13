@@ -5,7 +5,7 @@ export default function EmailPage() {
   return (
     <SimpleActionPage
       {...sharedActionContent}
-      buttonHref="https://us06web.zoom.us/webinar/register/1417968203700/WN_yuDoTWTxQjSSWMo_LMZqZQ"
+      buttonHref="https://us06web.zoom.us/webinar/register/3117971663160/WN_y3oRlkY7SnyerPVUnDtDkQ"
     />
   );
 }

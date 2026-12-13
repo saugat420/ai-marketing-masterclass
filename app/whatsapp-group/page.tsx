@@ -6,7 +6,7 @@ export default function WhatsAppGroupPage() {
       heading="Join Our WhatsApp Group Before You Leave"
       description="Click the button below to join our WhatsApp group now, so you don't miss any important updates, reminders, or session links."
       buttonLabel="Join WhatsApp Group"
-      buttonHref="https://chat.whatsapp.com/G0CiWoMWsJyFV48AUa511K"
+      buttonHref="https://chat.whatsapp.com/I0z9bND9vaIB2Pmk7t1DJM"
     />
   );
 }

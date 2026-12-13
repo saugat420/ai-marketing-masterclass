@@ -5,7 +5,7 @@ export default function WhatsAppPage() {
   return (
     <SimpleActionPage
       {...sharedActionContent}
-      buttonHref="https://us06web.zoom.us/webinar/register/4417968203873/WN_yuDoTWTxQjSSWMo_LMZqZQ"
+      buttonHref="https://us06web.zoom.us/webinar/register/6017971663340/WN_y3oRlkY7SnyerPVUnDtDkQ"
     />
   );
 }
