@@ -14,7 +14,7 @@ export default function ThanksPage() {
               <span className="live-pulse-dot" />
               LIVE
             </span>
-            <span>16th December at 8 PM on ZOOM</span>
+            <span>20th December at 8 PM on ZOOM</span>
           </div>
           <h1 className="mx-auto max-w-[22rem] text-[2rem] font-extrabold leading-tight sm:max-w-4xl sm:text-5xl">
             <span className="block sm:inline">You&apos;re Registered</span>{" "}
@@ -49,7 +49,7 @@ export default function ThanksPage() {
                 Live Session
               </div>
               <div className="px-4 py-4">
-                <p className="text-4xl font-black leading-none text-white">16</p>
+                <p className="text-4xl font-black leading-none text-white">20</p>
                 <p className="mt-1 text-sm font-extrabold uppercase tracking-[0.2em] text-cyan-200">
                   Dec
                 </p>
@@ -70,7 +70,7 @@ export default function ThanksPage() {
                 Last 39 seats remaining
               </p>
               <a
-                href="https://us06web.zoom.us/webinar/register/6017971701755/WN_y3oRlkY7SnyerPVUnDtDkQ"
+                href="https://us06web.zoom.us/webinar/register/4317974284914/WN_XOfwclZsTuienitvDXFhZw"
                 className="primary-cta mt-5 w-full rounded-xl bg-[linear-gradient(100deg,#1e5096_0%,#0ea5e9_48%,#6d5dfc_100%)] px-6 py-3.5 text-center text-sm font-extrabold text-white shadow-[0_22px_52px_rgba(14,165,233,0.34),0_0_32px_rgba(109,93,252,0.28)] transition focus:outline-none focus:ring-2 focus:ring-cyan-300/40 focus:ring-offset-2 focus:ring-offset-[#05070d] sm:w-auto"
               >
                 <span>Register for the Masterclass</span>
@@ -91,7 +91,7 @@ export default function ThanksPage() {
           </p>
           <div className="mt-8 flex justify-center">
             <a
-              href="https://chat.whatsapp.com/I0z9bND9vaIB2Pmk7t1DJM"
+              href="https://chat.whatsapp.com/EyrlAn9MRbbK35ZiwbGXMe"
               className="primary-cta whatsapp-cta rounded-full px-6 py-3.5 text-sm font-extrabold text-white transition focus:outline-none focus:ring-2 focus:ring-green-300/50 focus:ring-offset-2 focus:ring-offset-[#05070d]"
             >
               <span className="inline-flex items-center gap-2">
