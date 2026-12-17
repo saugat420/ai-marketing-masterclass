@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   description:
     "Free live AI Marketing Masterclass for students, job seekers, working professionals, and beginners in Nepal.",
   icons: {
-    icon: "/Sikumna%20Round%20Logo.png",
-    shortcut: "/Sikumna%20Round%20Logo.png",
-    apple: "/Sikumna%20Round%20Logo.png",
+    icon: "/masterclass-assets/v1/icon.png",
+    shortcut: "/masterclass-assets/v1/icon.png",
+    apple: "/masterclass-assets/v1/icon.png",
   },
 };
 
