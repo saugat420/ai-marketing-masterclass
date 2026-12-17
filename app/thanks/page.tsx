@@ -117,7 +117,7 @@ export default function ThanksPage() {
             <p>See you inside the masterclass.</p>
             <div className="mt-4 flex items-center justify-center gap-3">
               <img
-                src="/saugat-signoff.png"
+                src="/masterclass-assets/v1/signoff.webp"
                 alt="Saugat Basnet"
                 className="size-12 rounded-full object-cover"
               />

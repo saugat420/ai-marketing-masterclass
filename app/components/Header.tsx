@@ -6,12 +6,13 @@ export function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-center px-4 py-3 sm:px-6 sm:py-4 lg:px-8">
         <Link
           href="/"
+          prefetch={false}
           className="relative block"
           aria-label="Saugat home"
         >
           <span className="absolute inset-x-5 inset-y-1 rounded-full bg-cyan-400/25 blur-2xl" />
           <img
-            src="/Sikumna%20new%20logo%20black%20bg.png"
+            src="/masterclass-assets/v1/sikumna.webp"
             alt="Sikumna logo"
             className="relative h-9 w-auto object-contain sm:h-11"
           />
