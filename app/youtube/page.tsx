@@ -5,7 +5,7 @@ export default function YouTubePage() {
   return (
     <SimpleActionPage
       {...sharedActionContent}
-      buttonHref="https://us06web.zoom.us/webinar/register/6417977676565/WN__rUXnZ9dSZKD54oHTvSzww"
+      buttonHref="https://us06web.zoom.us/webinar/register/9017980319671/WN_RxoWY5SBTzSK2Resf23yIg"
     />
   );
 }
